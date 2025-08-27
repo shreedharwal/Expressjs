@@ -1,0 +1,15 @@
+{
+  "name": "expres_tutorial",
+  "version": "1.0.0",
+  "description": "This is a practice tutorial from basic to advance.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
